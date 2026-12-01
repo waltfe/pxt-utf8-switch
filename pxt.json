@@ -1,0 +1,14 @@
+{
+    "name": "utf8-switch",
+    "version": "0.0.1",
+    "description": "Minimal extension to test package-level UTF-8 configuration",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "utf8": true,
+    "public": true
+}
